@@ -1,5 +1,5 @@
 import '@/style.css';
-import { validateName } from '@/utils/validation.js';
+import { validateName } from '@/validation.js';
 import logoUrl from '@assets/vite-mark.svg';
 
 const modeElement = document.querySelector('#mode');
